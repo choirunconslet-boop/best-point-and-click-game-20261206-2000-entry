@@ -1,0 +1,40 @@
+/* style.css — the page around the canvas: dark room, centred game. */
+* { box-sizing: border-box; }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #14100c;
+  color: #f4ead0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  border: 3px solid #5a4028;
+  border-radius: 6px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.7);
+  background: #3a2f4d;
+}
+
+.help {
+  max-width: 1280px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #c9b48a;
+  text-align: center;
+}
